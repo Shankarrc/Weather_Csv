@@ -1,0 +1,7 @@
+com\weather\repository\WeatherDataRepository.class
+com\weather\model\WeatherData.class
+com\weather\service\WeatherService.class
+com\weather\controller\WeatherController.class
+com\weather\model\TemperatureStats.class
+com\weather\WeatherApplication.class
+com\weather\loader\CsvDataLoader.class
